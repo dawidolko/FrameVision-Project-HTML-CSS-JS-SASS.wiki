@@ -1,73 +1,33 @@
-# FrameVision Project HTML CSS JS SASS
+# FrameVision
 
-[![Build](https://img.shields.io/github/actions/workflow/status/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/Build.yml?label=build&logo=github)](https://github.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/actions)
-[![License](https://img.shields.io/github/license/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS)](https://github.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS?style=social)](https://github.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/stargazers)
+FrameVision Studio is a single-page demo site for a photography studio, built with HTML, SCSS and vanilla JavaScript. There is no framework, no animation library and no package dependencies.
 
-## Overview
+**Live demo:** https://framevision.dawidolko.pl
 
-A modern photography and image gallery website showcasing visual content with elegant presentation and interactive features. Built with HTML5, CSS3, JavaScript, and SASS, this project delivers a stunning portfolio experience with advanced image viewing capabilities, responsive galleries, and smooth animations.
+## Features
 
-### Key Features
+- Sections: header with a booking button, about, services, a call-to-action strip, team, testimonials, working hours and contact
+- Navigation that gets a background after 50 px of scroll, and a burger menu that closes when a link is tapped
+- Scroll-reveal animations for elements marked `.reveal`, `.move` and `.moves`
+- Scroll-to-top button that appears after 450 px
+- Booking modal that checks name and phone are filled; it closes on Escape or an outside click
+- Testimonials slider that advances every 3.5 seconds
+- Click on an email link copies the address to the clipboard
+- WebP images with JPG fallbacks, skip link to `#main-content`, accessibility panel
 
-- 🖼️ **Image Gallery** - Beautiful photo presentation with lightbox
-- 🎨 **SASS Architecture** - Modular and maintainable styling
-- 📱 **Responsive Design** - Optimized for all screen sizes
-- ⚡ **Interactive Animations** - Smooth transitions and effects
-- 🔍 **Image Zoom** - Detailed photo viewing
-- 🎯 **Filter Categories** - Sort images by type or theme
-- 🌐 **Modern Layout** - Grid-based responsive design
-- 💫 **Lazy Loading** - Optimized image loading performance
+## Tech stack
 
-## Technology Stack
+- HTML5 (`index.html` plus `404.html`)
+- SCSS in `sass/`: `main.scss` with colour, size and mixin partials and `_small`, `_medium`, `_large` breakpoint partials
+- Compiled CSS in `css/` (`main.css` and the shared `site.css`)
+- One script, [js/main.js](https://github.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/blob/main/js/main.js), that handles the navigation, reveals, modal, slider and email copy
+- Font Awesome Free icons, self-hosted in `fonts/`
 
-- **HTML5** - Semantic markup structure
-- **CSS3** - Advanced styling and animations
-- **JavaScript** - Interactive functionality
-- **SASS** - CSS preprocessing
-- **Responsive Design** - Mobile-first approach
-- **Flexbox/Grid** - Modern layout techniques
+The whole site is one page and one script, so there is no separate Architecture page. Licence: MIT ([LICENSE](https://github.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/blob/main/LICENSE)).
 
-## Project Structure
+## Pages
 
-```
-FrameVision-Project-HTML-CSS-JS-SASS/
-├── src/
-│   ├── html/
-│   ├── scss/
-│   ├── js/
-│   └── assets/
-├── dist/
-└── README.md
-```
-
-## Quick Start
-
-```bash
-# Clone repository
-git clone https://github.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS.git
-
-# Navigate to project
-cd FrameVision-Project-HTML-CSS-JS-SASS
-
-# Install dependencies
-npm install
-
-# Compile SASS
-npm run sass
-
-# Run development server
-npm start
-
-# Build for production
-npm run build
-```
-
-## Author
-
-**Dawid Olko**
-- GitHub: https://github.com/dawidolko
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
+- [[Getting Started|Getting-Started]]
+- [[Deployment]]
+- [[FAQ]]
+- [[Support]]
