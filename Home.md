@@ -6,7 +6,7 @@ There is no backend. The site is static HTML, one stylesheet and a few JavaScrip
 
 **Live site:** https://framevision.dawidolko.pl
 
-**Version described here:** 2.0.0, see the [changelog](https://github.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/blob/main/CHANGELOG.md).
+**Version described here:** 2.1.0, see the [changelog](https://github.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/blob/main/CHANGELOG.md).
 
 ## Features
 
@@ -40,4 +40,4 @@ From [`package.json`](https://github.com/dawidolko/FrameVision-Project-HTML-CSS-
 - [[FAQ]]
 - [[Support]]
 
-License: [MIT](https://github.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/blob/main/LICENSE). The Instrument Sans font has its own licence in [`fonts/OFL-instrument-sans.txt`](https://github.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/blob/main/fonts/OFL-instrument-sans.txt).
+License: [MIT](https://github.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/blob/main/LICENSE). The typefaces, made from Hubot Sans and Source Sans 3, keep their own licences in [`fonts/`](https://github.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/tree/main/fonts).

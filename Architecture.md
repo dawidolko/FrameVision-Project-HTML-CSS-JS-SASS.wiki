@@ -9,12 +9,12 @@ src/
   parts.mjs          header, footer, icons, photos, the whole document with its <head>
   finder.mjs         markup of the viewfinder, for the home page and the simulator
   pages/             one module for each of the eight pages
-sass/                tokens, base, controls, frame, finder, pages, print
+sass/                tokens, base, controls, frame, finder, pages, motion, print
 js/                  modules of the browser
   lib/               rules without the DOM: exposure, scenes, session, sun
 tools/               build.mjs, serve.mjs, og.mjs
 tests/               lib.test.mjs (rules), site.test.mjs (built pages)
-img/, fonts/         photographs, share pictures, icon, Instrument Sans
+img/, fonts/         photographs, share pictures, icon, the two typefaces
 a11y/, support/      accessibility panel and support menu
 docs/                seo.md, pictures of the README
 
