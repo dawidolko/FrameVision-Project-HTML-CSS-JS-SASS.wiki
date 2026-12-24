@@ -1,25 +1,37 @@
 # FAQ
 
-### I ran the Sass command from the README and nothing changed.
+### Is FrameVision a real studio?
 
-The README command writes `css/style.css`, but `index.html` loads `css/main.css` (and `css/site.css`). Point the Sass output at `css/main.css` if you want the page to pick up your changes. `css/site.css` has no SCSS source; edit it directly.
+No. The studio, the team and the opening hours are invented. The tools are real and work in your browser.
 
-### The accessibility panel and favicon do not load when I open index.html directly.
+### Does the planner send my booking?
 
-They use root-relative paths (`/a11y/a11y-panel.js`, `/img/logo.webp`). From `file://` those point to the root of your disk. Serve the folder with `python3 -m http.server`.
+No. The plan stays in your browser. You can print it, copy it or save it as a calendar file.
 
-### Does the booking form send anything?
+### Is the picture in the viewfinder a real camera?
 
-No. It only checks that name and phone are not empty, shows "Your session request was sent successfully" and closes after 3.5 seconds. There is no backend and nothing is stored.
+No. It is one photograph per scene, blurred and brightened with the formulas of a real lens. See [[Viewfinder]].
 
-### Clicking the email address does not open my mail app.
+### Why does the picture not blur on my computer?
 
-`js/main.js` copies the address to the clipboard instead and shows a short message. Clipboard access needs a secure context, which `https://` and `http://localhost` both are.
+The browser has no WebGL 2, or it is switched off. The photograph then stays as it is and only the brightness changes. The numbers under the picture are still right.
 
-### Can I stop the testimonials slider?
+### How exact are the golden hour times?
 
-Not from the UI. It advances every 3.5 seconds via `setInterval` in `js/main.js`.
+Within a minute or two of published tables. The calculator does not know about hills, buildings or clouds.
 
-### Do I need Node or npm?
+### Can I add my own city?
 
-No. The `package-lock.json` in the repo is empty and there is no `package.json`.
+Not on the page. In the code, add it with its coordinates and time zone to the list in [`js/lib/sun.js`](https://github.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/blob/main/js/lib/sun.js).
+
+### I changed a page and the change is gone. Why?
+
+The HTML files are written by the build. Edit the module in `src/pages/` and run `npm run build`.
+
+### Does the site work without a connection?
+
+Pages you have already opened do. The service worker keeps up to 60 files and uses them when the network does not answer.
+
+### Which data does the site keep?
+
+Your roll, finished assignments, plan, theme and accessibility settings, all in `localStorage` of your browser. Clearing the data of the site removes them.
