@@ -71,6 +71,8 @@ The shutter button puts the picture on the roll. The roll holds the last eight, 
 | Low light without grain | Barber shop | ISO 400 or lower, no shake, within half a stop |
 | A bright, airy portrait | Studio | Sitter in focus, no shake, meter from +0.7 to +1.3 |
 
+![Exposure simulator in the dark theme](https://raw.githubusercontent.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/main/docs/readme/simulator.webp)
+
 ## Add a scene
 
 1. Put the photographs in `img/photos/`.

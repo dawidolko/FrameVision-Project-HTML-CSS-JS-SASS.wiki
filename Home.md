@@ -1,5 +1,7 @@
 # FrameVision
 
+![FrameVision: a picture of the project above a band with its logo, its name and framevision.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/images/banner.jpg)
+
 FrameVision is a website for learning how a camera sees light and for planning a photo shoot. Its centre is a working viewfinder: change the aperture, shutter speed, ISO or focus point and the photograph on the screen changes the way it would in a camera.
 
 There is no backend. The site is static HTML, one stylesheet and a few JavaScript modules, without a framework. The FrameVision studio, its team and its opening hours are invented, and the planner sends nothing to anybody. How the viewfinder works is described in [[Viewfinder]].
@@ -18,6 +20,8 @@ There is no backend. The site is static HTML, one stylesheet and a few JavaScrip
 - Gallery of 13 photographs with filters and a lightbox
 - Pages about the kinds of sessions, clothes and the studio
 - Light and dark theme, an accessibility panel, web app manifest and service worker
+
+![FrameVision on a desktop screen: headline, viewfinder and rings](https://raw.githubusercontent.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/main/docs/readme/desktop.webp)
 
 ## Tech stack
 

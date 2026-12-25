@@ -12,7 +12,7 @@ src/
 sass/                tokens, base, controls, frame, finder, pages, motion, print
 js/                  modules of the browser
   lib/               rules without the DOM: exposure, scenes, session, sun
-tools/               build.mjs, serve.mjs, og.mjs
+tools/               build.mjs, serve.mjs, pictures.mjs
 tests/               lib.test.mjs (rules), site.test.mjs (built pages)
 img/, fonts/         photographs, share pictures, icon, the two typefaces
 a11y/, support/      accessibility panel and support menu
@@ -92,6 +92,8 @@ The rules are in [`js/lib/session.js`](https://github.com/dawidolko/FrameVision-
 A second outfit adds 15 minutes, hair and make-up 45 and a pet 15. The studio is open Monday to Friday 9:00 to 19:00 and Saturday 10:00 to 18:00; on Sunday it takes weddings only. Outdoors the planner also offers a start at sunrise and a session that ends at dusk. The day can be from tomorrow to a year ahead.
 
 The plan can be printed, copied as text or saved as an `.ics` file.
+
+![Session planner with calendar and summary](https://raw.githubusercontent.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/main/docs/readme/planner.webp)
 
 ## Golden hour
 

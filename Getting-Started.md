@@ -56,16 +56,16 @@ Do not edit the HTML files in the root or in the page folders: the build overwri
 
 ## Share pictures and icons
 
-[`tools/og.mjs`](https://github.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/blob/main/tools/og.mjs) makes the share pictures in `img/og/`, the app icons and raw screenshots for the README. It needs a running server and a Chromium browser, and it uses Playwright, which is not a package of the project:
+[`tools/pictures.mjs`](https://github.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS/blob/main/tools/pictures.mjs) makes the app icons and raw screenshots for the README. The share pictures in `img/og/` are photographs of the pages with the band of all projects, made by [standard/share](https://github.com/dawidolko/dawidolko/tree/main/standard/share). The script needs a running server and a Chromium browser, and it uses Playwright, which is not a package of the project:
 
 ```bash
 npm start
-PLAYWRIGHT=/path/to/playwright-core CHROME=/path/to/chrome node tools/og.mjs og
+PLAYWRIGHT=/path/to/playwright-core CHROME=/path/to/chrome node tools/pictures.mjs icons
 ```
 
 | Argument or variable | Meaning |
 | --- | --- |
-| `og`, `icons`, `readme` | Makes only that group; without an argument, all of them |
+| `icons`, `readme` | Makes only that group; without an argument, both |
 | `PLAYWRIGHT` | Path to `playwright-core` |
 | `CHROME` | Path to the browser |
 | `BASE` | Address of the running site, `http://localhost:4361` by default |
